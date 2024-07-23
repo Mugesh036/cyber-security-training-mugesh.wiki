@@ -1,3 +1,7 @@
+Steganography
+
+
+
 Step 1:  To download the image in browser the save in desktop 
 ![image](https://github.com/user-attachments/assets/c9adb9a3-97e6-4586-8243-1990eff712bf)
 Step 2 : To create the notepad and the text in notepad then put in the desktop
